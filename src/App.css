@@ -1,0 +1,12 @@
+.page-container {
+  width: 800px;
+  margin: 0 auto;
+}
+
+.enabled {
+  background-color: rgb(30, 211, 75);
+}
+.disabled {
+  background-color: rgb(228, 25, 25);
+  color: white;
+}

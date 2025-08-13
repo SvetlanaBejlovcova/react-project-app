@@ -1,0 +1,29 @@
+{
+  "fishes": [
+    {
+      "id": 1,
+      "name": "Poseidon",
+      "type": "small"
+    },
+    {
+      "id": 2,
+      "name": "Stellamaris",
+      "type": "big"
+    },
+    {
+      "id": 3,
+      "name": "Coral",
+      "type": "small"
+    },
+    {
+      "id": 4,
+      "name": "Nemo",
+      "type": "small"
+    },
+    {
+      "id": 5,
+      "name": "Ariel",
+      "type": "big"
+    }
+  ]
+}
