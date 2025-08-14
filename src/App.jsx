@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import "./App.css";
 import rawData from "./fishData.json";
 import FishList from "./components/FishList";
@@ -86,11 +86,8 @@ function App() {
           name="aquarium"
           onClick={() => {
             setActiveTab(2);
-            setWidth(1);
-            setLength(1);
-            setHeight(1);
-            setValidDimensions(false);
           }}
+          onClickCapture={handleOnChange}
         >
           Aquarium
         </button>
